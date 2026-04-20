@@ -1,0 +1,33 @@
+/* File Explorer Item Label */
+.monaco-tree .monaco-tree-row .label-name,
+.monaco-list .monaco-list-row .monaco-icon-label .label-name {
+  font-family: "SF Mono", monospace !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+}
+
+.explorer-item-edited {
+  font-family: SF Mono !important;
+  font-size: 12px !important;
+}
+
+/* Search Label */
+.search-label {
+  font-family: "SF Mono" !important;
+  font-size: 12px !important;
+  display: block;
+}
+
+/* Command palette text input */
+.quick-input-filter .monaco-inputbox {
+  border-radius: 12px !important;
+  padding: 8px 14px !important;
+  border: none !important;
+  font-family: "SF Mono" !important;
+  font-size: 12px !important;
+  margin-bottom: 16px !important;
+}
+
+.tab {
+  font-family: "SF Mono" !important;
+}
